@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": "../reports"
+		},
+		{
+			"path": "."
+		},
+		{
+			"path": "../data"
+		},
+		{
+			"path": "../models"
+		},
+		{
+			"path": "../notebooks"
+		}
+	]
+}
